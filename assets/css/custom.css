@@ -1,0 +1,42 @@
+/* Midnight Slate Palette Overrides for Chirpy */
+:root,
+html[data-mode="dark"] {
+  /* Core Backgrounds */
+  --main-bg: #0B1120;
+  --sidebar-bg: #0d1526;
+  --card-bg: #111827;
+  --card-hover-bg: #172D49;
+  --main-border-color: #1e293b;
+
+  /* Typography & Links */
+  --text-color: #e2e8f0;
+  --text-muted-color: #94a3b8;
+  --link-color: #60A5FA;
+  --link-underline-color: #22D3EE;
+
+  /* Custom Semantic Tokens (for badges, callouts, and KB cards) */
+  --blue-fill: #172D49;   --blue-border: #60A5FA;
+  --cyan-fill: #15333A;   --cyan-border: #22D3EE;
+  --violet-fill: #302447; --violet-border: #A78BFA;
+  --amber-fill: #3B2D1B;  --amber-border: #FBBF24;
+  --coral-fill: #3B2029;  --coral-border: #FB7185;
+  --green-fill: #16352B;  --green-border: #4ADE80;
+}
+
+/* Style Sidebar Active & Hover States */
+#sidebar .nav-item.active .nav-link {
+  color: var(--cyan-border);
+  background-color: var(--cyan-fill);
+  border-left: 3px solid var(--cyan-border);
+}
+
+#sidebar .nav-item .nav-link:hover {
+  color: var(--blue-border);
+}
+
+/* Semantic Callout / Tag Utility Classes */
+.badge-dfir   { background: var(--coral-fill);  border: 1px solid var(--coral-border);  color: var(--coral-border); }
+.badge-hunt   { background: var(--cyan-fill);   border: 1px solid var(--cyan-border);   color: var(--cyan-border); }
+.badge-harden { background: var(--amber-fill);  border: 1px solid var(--amber-border);  color: var(--amber-border); }
+.badge-auto   { background: var(--green-fill);  border: 1px solid var(--green-border);  color: var(--green-border); }
+.badge-arch   { background: var(--violet-fill); border: 1px solid var(--violet-border); color: var(--violet-border); }
