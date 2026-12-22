@@ -42,5 +42,5 @@ html[data-mode="dark"] {
 .badge-arch   { background: var(--violet-fill); border: 1px solid var(--violet-border); color: var(--violet-border); }
 
 body {
-  outline: 4px solid #22D3EE !important;
+  border: 6px solid #22D3EE !important;
 }
