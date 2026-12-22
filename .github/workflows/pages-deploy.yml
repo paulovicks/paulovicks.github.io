@@ -1,26 +1,19 @@
-name: "Build and Deploy"
+name: Build and Deploy
+
 on:
   push:
     branches:
-      - main
-      - master
-    paths-ignore:
-      - .gitignore
-      - README.md
-      - LICENSE
-
-  # Allows you to run this workflow manually from the Actions tab
-  workflow_dispatch:
+      - main # Builds and deploys live when merging development -> main
+  workflow_dispatch: # Allows manual runs from the Actions tab
 
 permissions:
   contents: read
   pages: write
   id-token: write
 
-# Allow one concurrent deployment
 concurrency:
   group: "pages"
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -28,33 +21,18 @@ jobs:
 
     steps:
       - name: Checkout
-<<<<<<< HEAD
         uses: actions/checkout@v4
-=======
-        uses: actions/checkout@v7
->>>>>>> v7.6.0
         with:
           fetch-depth: 0
-          # submodules: true
-          # If using the 'assets' git submodule from Chirpy Starter, uncomment above
-          # (See: https://github.com/cotes2020/chirpy-starter/tree/main/assets)
 
       - name: Setup Pages
         id: pages
-<<<<<<< HEAD
-        uses: actions/configure-pages@v3
-=======
-        uses: actions/configure-pages@v6
->>>>>>> v7.6.0
+        uses: actions/configure-pages@v5
 
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
         with:
-<<<<<<< HEAD
-          ruby-version: 3
-=======
-          ruby-version: 3.4
->>>>>>> v7.6.0
+          ruby-version: 3.3
           bundler-cache: true
 
       - name: Build site
@@ -62,22 +40,14 @@ jobs:
         env:
           JEKYLL_ENV: "production"
 
-      - name: Test site
+      - name: Test site (Optional HTML link check)
         run: |
           bundle exec htmlproofer _site \
-<<<<<<< HEAD
-            \-\-disable-external=true \
-            \-\-ignore-urls "/^http:\/\/127.0.0.1/,/^http:\/\/0.0.0.0/,/^http:\/\/localhost/"
+            --disable-external \
+            --ignore-urls "/^http:\/\/127.0.0.1/,/^http:\/\/0.0.0.0/,/^http:\/\/localhost/"
 
       - name: Upload site artifact
-        uses: actions/upload-pages-artifact@v1
-=======
-            \-\-disable-external \
-            \-\-ignore-urls "/^http:\/\/127.0.0.1/,/^http:\/\/0.0.0.0/,/^http:\/\/localhost/"
-
-      - name: Upload site artifact
-        uses: actions/upload-pages-artifact@v5
->>>>>>> v7.6.0
+        uses: actions/upload-pages-artifact@v3
         with:
           path: "_site${{ steps.pages.outputs.base_path }}"
 
@@ -90,8 +60,4 @@ jobs:
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-<<<<<<< HEAD
-        uses: actions/deploy-pages@v2
-=======
-        uses: actions/deploy-pages@v5
->>>>>>> v7.6.0
+        uses: actions/deploy-pages@v4

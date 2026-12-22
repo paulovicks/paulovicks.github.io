@@ -1,20 +1,23 @@
 /* Midnight Slate Palette Overrides for Chirpy */
 :root,
-html[data-mode="dark"] {
+html,
+html[data-mode="dark"],
+html[data-mode="light"],
+body {
   /* Core Backgrounds */
-  --main-bg: #0B1120;
-  --sidebar-bg: #0d1526;
-  --card-bg: #111827;
-  --card-hover-bg: #172D49;
-  --main-border-color: #1e293b;
+  --main-bg: #0B1120 !important;
+  --sidebar-bg: #0d1526 !important;
+  --card-bg: #111827 !important;
+  --card-hover-bg: #172D49 !important;
+  --main-border-color: #1e293b !important;
 
   /* Typography & Links */
-  --text-color: #e2e8f0;
-  --text-muted-color: #94a3b8;
-  --link-color: #60A5FA;
-  --link-underline-color: #22D3EE;
+  --text-color: #e2e8f0 !important;
+  --text-muted-color: #94a3b8 !important;
+  --link-color: #60A5FA !important;
+  --link-underline-color: #22D3EE !important;
 
-  /* Custom Semantic Tokens (for badges, callouts, and KB cards) */
+  /* Custom Semantic Tokens */
   --blue-fill: #172D49;   --blue-border: #60A5FA;
   --cyan-fill: #15333A;   --cyan-border: #22D3EE;
   --violet-fill: #302447; --violet-border: #A78BFA;
@@ -40,7 +43,3 @@ html[data-mode="dark"] {
 .badge-harden { background: var(--amber-fill);  border: 1px solid var(--amber-border);  color: var(--amber-border); }
 .badge-auto   { background: var(--green-fill);  border: 1px solid var(--green-border);  color: var(--green-border); }
 .badge-arch   { background: var(--violet-fill); border: 1px solid var(--violet-border); color: var(--violet-border); }
-
-body {
-  border: 6px solid #22D3EE !important;
-}
