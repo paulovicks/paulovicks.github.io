@@ -1,13 +1,15 @@
 ---
 icon: fas fa-user-shield
-order: 4
+order: 1
 ---
 
-I am a **Cybersecurity Engineer III** with **21+ years in Information Technology**—combining a decade of enterprise network and systems administration with 11 years in security operations, engineering, and digital forensics.
+I am a **Cybersecurity Engineer** with **21+ years in Information Technology**—combining a decade of enterprise network and systems administration with 11 years in security operations, engineering, and digital forensics.
 
 ### Background
-* **Education:** B.S. in Information Technology *(Network Security & Computer Forensics)*
-* **Career Arc:** 10 Years Net/SysAdmin → 11 Years Cybersecurity *(Analyst I → Engineer III)*
+* **Education:** A.A.S. in Information Technology *(Network Security & Computer Forensics)*
+* **Experience:** 
+  * 10 Years Information Technology *(Help Desk/Net Admin/Sys Admin)*
+  * 11 Years Cybersecurity *(Analyst I → Engineer III)*
 
 ### Featured Repositories
 * **[ir-triage-collector](https://github.com/<username>/ir-triage-collector)** — Zero-dependency live-response forensic triage scripts (RFC 3227 aligned).
