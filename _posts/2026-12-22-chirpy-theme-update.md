@@ -1,6 +1,6 @@
 ---
 title: "GitHub Pages: Updating Chirpy Theme"
-date: 2026-12-22 10:00:00 -0500
+date: 2026-12-22 11:00:00 -0500
 categories: [GitHub]
 tags: [github-pages, jekyll, chirpy, ssg, sop]
 ---

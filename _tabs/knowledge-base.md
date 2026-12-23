@@ -168,7 +168,7 @@ bundle exec jekyll serve --livereload
 Before touching `main`, make sure your working tree and builds are clean:
 
 1. Confirm no leftover test/debug rules exist:
-   * Remove any temporary rules (e.g., border/outline rule from `assets/css/custom.css`)
+   * Remove any temporary rules (e.g., border/outline rule from `../assets/css/custom.css.bak`)
    * Check for unresolved merge markers: `git grep -nE "<<<<<<<|=======|>>>>>>>"`
 2. Verify placeholders are replaced:
    * Confirm `_config.yml`, `_data/contact.yml` and `_tabs/XXX.md`

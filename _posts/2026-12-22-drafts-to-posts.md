@@ -1,6 +1,6 @@
 ---
 title: "GitHub Pages: Going from Development Drafts to Published Posts"
-date: 2026-12-22 10:00:00 -0500
+date: 2026-12-22 12:00:00 -0500
 categories: [GitHub]
 tags: [github-pages, jekyll, chirpy, ssg, sop, writing, publishing]
 ---

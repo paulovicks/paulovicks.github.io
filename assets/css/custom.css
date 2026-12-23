@@ -38,8 +38,53 @@ body {
 }
 
 /* Semantic Callout / Tag Utility Classes */
-.badge-dfir   { background: var(--coral-fill);  border: 1px solid var(--coral-border);  color: var(--coral-border); }
-.badge-hunt   { background: var(--cyan-fill);   border: 1px solid var(--cyan-border);   color: var(--cyan-border); }
-.badge-harden { background: var(--amber-fill);  border: 1px solid var(--amber-border);  color: var(--amber-border); }
-.badge-auto   { background: var(--green-fill);  border: 1px solid var(--green-border);  color: var(--green-border); }
-.badge-arch   { background: var(--violet-fill); border: 1px solid var(--violet-border); color: var(--violet-border); }
+[class*="badge-"] {
+  --badge-bg: var(--blue-fill);
+  --badge-border: var(--blue-border);
+  --badge-text: var(--blue-border);
+
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  padding: 0.2em 0.65em;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--badge-border) 55%, transparent);
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--badge-bg) 92%, #ffffff 8%),
+    var(--badge-bg)
+  );
+  color: var(--badge-text);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.72em;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  vertical-align: middle;
+  white-space: nowrap;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 1px 2px rgba(0, 0, 0, 0.35);
+}
+
+/* Optional subtle status dot */
+[class*="badge-"]::before {
+  content: "";
+  width: 0.45em;
+  height: 0.45em;
+  border-radius: 50%;
+  background: currentColor;
+  box-shadow: 0 0 8px currentColor;
+  flex-shrink: 0;
+}
+
+.badge-dfir   { --badge-bg: var(--coral-fill);  --badge-border: var(--coral-border);  --badge-text: #fda4af; }
+.badge-hunt   { --badge-bg: var(--cyan-fill);   --badge-border: var(--cyan-border);   --badge-text: #67e8f9; }
+.badge-harden { --badge-bg: var(--amber-fill);  --badge-border: var(--amber-border);  --badge-text: #fde68a; }
+.badge-auto   { --badge-bg: var(--green-fill);  --badge-border: var(--green-border);  --badge-text: #86efac; }
+.badge-arch   { --badge-bg: var(--violet-fill); --badge-border: var(--violet-border); --badge-text: #c4b5fd; }
+
+/* Heading spacing when used inside Knowledge Base section headers */
+h2 > [class*="badge-"] {
+  margin-right: 0.55rem;
+  transform: translateY(-0.08em);
+}
