@@ -160,8 +160,76 @@ collections:
   tabs:
     output: true
     sort_by: order
+  kb:
+    output: true
+    permalink: /kb/:name/
 
 defaults:
+  - scope:
+      path: ""
+      type: kb
+    values:
+      layout: page
+      toc: true
+  - scope:
+      path: "_kb/dfir"
+      type: kb
+    value:
+      domain: dfir
+      badge_class: badge-dfir
+      badge_label: DFIR
+  - scope:
+      path: "_kb/hunt"
+      type: kb
+    values:
+      domain: hunt
+      badge_class: badge-hunt
+      badge_label: Packet Analysis
+  - scope:
+      path: "_kb/harden"
+      type: kb
+    values:
+      domain: harden
+      badge_class: badge-harden
+      badge_label: Hardening
+  - scope:
+      path: "_kb/auto"
+      type: kb
+    values:
+      domain: auto
+      badge_class: badge-auto
+      badge_label: CI/CD
+  - scope:
+      path: "_kb/gov"
+      type: kb
+    values:
+      domain: gov
+      badge_class: badge-arch
+      badge_label: Governance
+  - scope:
+      path: "_kb/gov/pol"
+      type: kb
+    values:
+      domain: gov
+      doc_tier: policy
+      badge_class: badge-arch
+      badge_label: Policy
+  - scope:
+      path: "_kb/gov/std"
+      type: kb
+    values:
+      domain: gov
+      doc_tier: standard
+      badge_class: badge-arch
+      badge_label: Standard
+  - scope:
+      path: "_kb/gov/sop"
+      type: kb
+    values:
+      domain: gov
+      doc_tier: sop
+      badge_class: badge-harden
+      badge_label: SOP
   - scope:
       path: ""
       type: posts
