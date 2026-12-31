@@ -3,9 +3,9 @@ name: Build and Deploy
 on:
   push:
     branches:
-      - main # Builds and deploys live when merging development -> main
-  workflow_dispatch: # Allows manual runs from the Actions tab
-
+      - main
+  workflow_dispatch:
+    
 permissions:
   contents: read
   pages: write
