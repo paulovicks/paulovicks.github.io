@@ -53,6 +53,7 @@ jobs:
               --ignore-urls "/^http:\/\/127.0.0.1/,/^http:\/\/0.0.0.0/,/^http:\/\/localhost/"
           else
             echo "htmlproofer not installed; skipping link check"
+          fi
 
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v4
